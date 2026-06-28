@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>المنيو — قهوة</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">قهوة</div>
+  <ul>
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="menu.html" class="active">المنيو</a></li>
+    <li><a href="about.html">قصتنا</a></li>
+    <li><a href="contact.html">تواصل</a></li>
+  </ul>
+  <a href="login.html" class="nav-cta">تسجيل الدخول</a>
+  <button class="burger">☰</button>
+</nav>
+
+<section class="page-hero">
+  <div class="tag">المنيو الكامل</div>
+  <h1 class="display">مشروبات وحلويات</h1>
+</section>
+
+<section class="menu">
+  <div class="menu-tabs reveal">
+    <span class="active" data-cat="all">الكل</span>
+    <span data-cat="hot">سخنة</span>
+    <span data-cat="cold">بارده</span>
+    <span data-cat="sweet">حلويات</span>
+  </div>
+  <div class="menu-grid reveal">
+    <div class="menu-item" data-cat="hot">
+      <div><div class="name display">إسبريسو كلاسيك</div><div class="desc">تحميص متوسط، نوتات شوكولاتة وكراميل</div></div>
+      <div class="price">45 ج.م</div>
+    </div>
+    <div class="menu-item" data-cat="hot">
+      <div><div class="name display">في 60</div><div class="desc">قهوة فلتر مقطّرة يدوي، تحميص خفيف</div></div>
+      <div class="price">55 ج.م</div>
+    </div>
+    <div class="menu-item" data-cat="hot">
+      <div><div class="name display">فلات وايت</div><div class="desc">حليب مبخّر مع طبقة رغوة رفيعة</div></div>
+      <div class="price">60 ج.م</div>
+    </div>
+    <div class="menu-item" data-cat="cold">
+      <div><div class="name display">كولد برو 12 ساعة</div><div class="desc">تخمير بارد بطيء، حلاوة طبيعية بدون سكر</div></div>
+      <div class="price">65 ج.م</div>
+    </div>
+    <div class="menu-item" data-cat="cold">
+      <div><div class="name display">آيس لاتيه فانيليا</div><div class="desc">إسبريسو مثلج مع حليب وفانيليا طبيعية</div></div>
+      <div class="price">62 ج.م</div>
+    </div>
+    <div class="menu-item" data-cat="cold">
+      <div><div class="name display">فرابيه كراميل</div><div class="desc">قهوة مخفوقة بالثلج وصوص كراميل</div></div>
+      <div class="price">68 ج.م</div>
+    </div>
+    <div class="menu-item" data-cat="sweet">
+      <div><div class="name display">تشيز كيك بسكويت</div><div class="desc">قطعة كريمي بقاعدة بسكويت محمص</div></div>
+      <div class="price">75 ج.م</div>
+    </div>
+    <div class="menu-item" data-cat="sweet">
+      <div><div class="name display">كروسون لوز</div><div class="desc">عجين فرنسي مقرمش محشو كريمة لوز</div></div>
+      <div class="price">48 ج.م</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>قهوة روستري — وسط البلد، القاهرة</span>
+  <span>مفتوح يوميًا 8 صباحًا – 12 منتصف الليل</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا — قهوة</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+<nav>
+  <div class="logo">قهوة</div>
+  <ul>
+    <li><a href="index.html">الرئيسية</a></li>
+    <li><a href="menu.html">المنيو</a></li>
+    <li><a href="about.html">قصتنا</a></li>
+    <li><a href="contact.html" class="active">تواصل</a></li>
+  </ul>
+  <a href="login.html" class="nav-cta">تسجيل الدخول</a>
+  <button class="burger">☰</button>
+</nav>
+
+<section class="page-hero">
+  <div class="tag">حجز طاولة أو استفسار</div>
+  <h1 class="display">تواصل معنا</h1>
+</section>
+
+<section class="contact-wrap">
+  <div class="contact-info reveal">
+    <h2 class="display">زورنا</h2>
+    <p>متواجدين في قلب وسط البلد، وقريبين من محطة مترو السادات.</p>
+    <div class="item"><b>العنوان:</b> 12 شارع طلعت حرب، وسط البلد، القاهرة</div>
+    <div class="item"><b>الهاتف:</b> 0211 234 5678</div>
+    <div class="item"><b>المواعيد:</b> يوميًا من 8 صباحًا حتى 12 منتصف الليل</div>
+    <div class="item"><b>الإيميل:</b> hello@qahwa-roastery.com</div>
+  </div>
+  <div class="form-card reveal">
+    <form id="contactForm">
+      <div class="field"><label>الاسم</label><input type="text" placeholder="اسمك بالكامل" required></div>
+      <div class="field"><label>رقم الهاتف</label><input type="tel" placeholder="01xxxxxxxxx" required></div>
+      <div class="field"><label>عدد الأفراد (للحجز)</label><input type="number" min="1" placeholder="2" ></div>
+      <div class="field"><label>رسالتك</label><textarea rows="4" placeholder="اكتب استفسارك أو موعد الحجز المفضل"></textarea></div>
+      <button type="submit" class="submit-btn">إرسال الرسالة</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <span>قهوة روستري — وسط البلد، القاهرة</span>
+  <span>مفتوح يوميًا 8 صباحًا – 12 منتصف الليل</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
